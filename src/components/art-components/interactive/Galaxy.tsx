@@ -32,6 +32,7 @@ function useWindowSize() {
 
 export function Galaxy() {
   const size = useWindowSize();
+  // return <canvas></canvas>
   return (
     <ParticlesProvider init={initEngine}>
       <Particles
