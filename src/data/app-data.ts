@@ -1,6 +1,6 @@
-import { Galaxy } from "../components/interactive/Galaxy";
-import { Doomfire } from "../components/animated/Doomfire";
-import { PixelArt } from "../components/static/PixelArt";
+import { Galaxy } from "../components/art-components/interactive/Galaxy";
+import { Doomfire } from "../components/art-components/animated/Doomfire";
+import { PixelArt } from "../components/art-components/static/PixelArt";
 
 export const categories: string[] = [
   "static",
