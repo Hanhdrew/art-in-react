@@ -1,7 +1,8 @@
 import { Links } from "../Links/Links";
+import "./Footer.css";
 
-const link1 = ["Home", "About"];
-const link2 = ["Contact", "Support"];
+const link1 = ["Home", "About, footer"];
+const link2 = ["Contact", "Support, footer"];
 
 export function Footer() {
   return (

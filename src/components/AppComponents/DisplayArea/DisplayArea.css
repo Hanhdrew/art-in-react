@@ -1,0 +1,6 @@
+.display-area {
+  display: flex;
+  flex-grow: 1;
+  padding: 30px;
+  border: 2px solid black;
+}

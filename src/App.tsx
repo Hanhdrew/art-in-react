@@ -1,6 +1,6 @@
 import "./App.css";
-import { DisplayArea } from "./components/app-components/DisplayArea/DisplayArea";
-import { Footer } from "./components/app-components/Footer/Footer";
+import { DisplayArea } from "./components/AppComponents/DisplayArea/DisplayArea";
+import { Footer } from "./components/AppComponents/Footer/Footer";
 export function App() {
   return (
     <>
