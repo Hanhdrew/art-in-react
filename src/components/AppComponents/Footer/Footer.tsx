@@ -1,17 +1,15 @@
 import { Links } from "../Links/Links";
+import { linkData } from "../../../data/app-data";
 import "./Footer.css";
-
-const link1 = ["Home", "About, footer"];
-const link2 = ["Contact", "Support, footer"];
 
 export function Footer() {
   return (
     <footer className="site-footer">
-      <Links links={link1} />
+      <Links {...linkData[0]} />
 
       <img src="" alt="" />
 
-      <Links links={link2} />
+      <Links {...linkData[1]} />
     </footer>
   );
 }

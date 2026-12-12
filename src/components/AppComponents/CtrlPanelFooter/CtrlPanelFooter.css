@@ -1,4 +1,7 @@
 .control-panel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
   border: 1px solid red;
-  flex-grow: 1;
 }

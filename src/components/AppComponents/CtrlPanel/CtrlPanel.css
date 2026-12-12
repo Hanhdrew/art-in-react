@@ -3,6 +3,7 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 30px;
-  background-color: black;
   width: 300px;
+  border: 1px solid blue;
+  padding: 10px;
 }

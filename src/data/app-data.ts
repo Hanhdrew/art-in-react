@@ -1,17 +1,21 @@
-import { Galaxy } from "../components/art-components/interactive/Galaxy";
-import { Doomfire } from "../components/art-components/animated/Doomfire";
-import { PixelArt } from "../components/art-components/static/PixelArt";
+import { Galaxy } from "../components/Categories/interactive/Galaxy";
+import { Doomfire } from "../components/Categories/animated/Doomfire";
+import { PixelArt } from "../components/Categories/static/PixelArt";
 
-export const categories: string[] = [
-  "static",
-  "animated",
-  "background",
-  "interactive",
-  "effects",
+export const categories = [
+  { name: "static" },
+  { name: "animated" },
+  { name: "background" },
+  { name: "interactive" },
+  { name: "effects" },
 ];
 
-const exports = ["png", "jpeg", "webp", "mp4", "interactive"];
-console.log(exports);
+export const linkData = [
+  { title: "listOne", links: ["link", "link", "link", "link"] },
+  { title: "listTwo", links: ["link", "link", "link", "link"] },
+];
+
+// const exports = ["png", "jpeg", "webp", "mp4", "interactive"];
 
 export const artData = [
   {
@@ -31,7 +35,7 @@ export const artData = [
   {
     id: "pixel-art",
     category: "cozy",
-    type: "staic",
+    type: "static",
     component: PixelArt,
     export: "image",
   },
