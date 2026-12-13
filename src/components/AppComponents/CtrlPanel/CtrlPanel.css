@@ -7,3 +7,9 @@
   border: 1px solid blue;
   padding: 10px;
 }
+
+.control-panel.collapsed {
+  width: fit-content;
+  height: fit-content;
+  margin-top: auto;
+}

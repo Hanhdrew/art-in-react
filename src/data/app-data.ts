@@ -17,6 +17,13 @@ export const linkData = [
 
 // const exports = ["png", "jpeg", "webp", "mp4", "interactive"];
 
+export const modalData = [
+  { type: "png", function: "save()" },
+  { type: "jpeg", function: "save()" },
+  { type: "mp4", function: "save()" },
+  { type: "interactive", function: "save()" },
+];
+
 export const artData = [
   {
     id: "galaxy",
