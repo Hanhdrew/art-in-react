@@ -9,11 +9,15 @@ export function CtrlDisplay({ category }: CtrlDisplayProps) {
   const [activeArt, setActiveArt] = useState(0);
 
   const increment = () => {
-    setActiveArt((prev) => prev + 1);
+    setActiveArt((prev) => {
+      return prev >= activeCategory.length - 1 ? 0 : prev + 1;
+    });
   };
 
   const decrement = () => {
-    setActiveArt((prev) => prev + 1);
+    setActiveArt((prev) => {
+      return prev === 0 ? activeCategory.length - 1 : prev - 1;
+    });
   };
 
   return (
@@ -33,3 +37,5 @@ export function CtrlDisplay({ category }: CtrlDisplayProps) {
     </div>
   );
 }
+
+//move state to displayArea and pass down the setter and state as props

@@ -18,7 +18,15 @@ export const modalData = [
 export const artData = {
   static: [
     {
-      name: "cozy art",
+      name: "cozy art 1",
+      id: "pixel-art",
+      category: "cozy",
+      type: "static",
+      component: PixelArt,
+      export: "image",
+    },
+    {
+      name: "cozy art 2",
       id: "pixel-art",
       category: "cozy",
       type: "static",
@@ -28,7 +36,15 @@ export const artData = {
   ],
   animated: [
     {
-      name: "Doomfire",
+      name: "Doomfire 1",
+      id: "doomfire",
+      category: "retro",
+      type: "animated",
+      component: Doomfire,
+      export: "video",
+    },
+    {
+      name: "Doomfire 2",
       id: "doomfire",
       category: "retro",
       type: "animated",
@@ -36,10 +52,19 @@ export const artData = {
       export: "video",
     },
   ],
-  background: [],
+  background: [
+    {
+      name: "Galaxy 1",
+      id: "galaxy",
+      category: "space",
+      type: "interactive",
+      component: Galaxy,
+      export: "interactive",
+    },
+  ],
   interactive: [
     {
-      name: "Galaxy",
+      name: "Galaxy 2",
       id: "galaxy",
       category: "space",
       type: "interactive",
@@ -49,7 +74,7 @@ export const artData = {
   ],
   effects: [
     {
-      name: "Fireworks",
+      name: "Fireworks 1",
       id: "fireworks",
       category: "effects",
       type: "effects",
