@@ -6,3 +6,7 @@ export type FooterGroup = {
 export type CtrlPanelFooterProps = {
   toggleCollapse: () => void;
 };
+
+export type CtrlDisplayProps = {
+  category: string;
+};

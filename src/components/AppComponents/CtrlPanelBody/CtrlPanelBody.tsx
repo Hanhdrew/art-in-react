@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { CtrlDisplay } from "../CtrlDisplay/CtrlDisplay";
-import { categories } from "../../../data/app-data";
+import { artData } from "../../../data/app-data";
 import "./CtrlPanelBody.css";
 
 export function CtrlPanelBody() {
+  const categories = Object.keys(artData);
+
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
 
   function toggleDisplay(categoryName: string) {
@@ -14,17 +16,15 @@ export function CtrlPanelBody() {
     <div className="control-panel-body">
       {categories.map((category) => {
         return (
-          <div key={category.name} className="control-row-btn-wrapper">
+          <div key={category} className="control-row-btn-wrapper">
             <button
-              key={category.name}
+              key={category}
               className="control-row-button"
-              onClick={() => toggleDisplay(category.name)}>
-              {category.name}
+              onClick={() => toggleDisplay(category)}>
+              {category}
             </button>
 
-            {activeCategory === category.name && (
-              <CtrlDisplay category={category.name} />
-            )}
+            {activeCategory === category && <CtrlDisplay category={category} />}
           </div>
         );
       })}
