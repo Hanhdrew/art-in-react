@@ -1,0 +1,13 @@
+.control-display {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  border: 2px solid green;
+  display: flex;
+  gap: 5px;
+}
+
+.btn-wrapper {
+  display: flex;
+  gap: 5px;
+}

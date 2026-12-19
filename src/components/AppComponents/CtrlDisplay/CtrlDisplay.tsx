@@ -1,12 +1,23 @@
-// import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
+import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
+import "./CtrlDisplay.css";
 
-export function CtrlDisplay() {
+type CtrlDisplayProps = {
+  category: string;
+};
+
+export function CtrlDisplay({ category }: CtrlDisplayProps) {
   return (
-    <div className="ctrl-display">
-      <h4>Title</h4>
+    <div className="control-display">
+      <h4>{category}</h4>
+
       <div className="btn-wrapper">
-        <button className="forward"></button>
-        <button className="backward"></button>
+        <button className="backward">
+          <LuChevronLeft />
+        </button>
+
+        <button className="forward">
+          <LuChevronRight />
+        </button>
       </div>
     </div>
   );
