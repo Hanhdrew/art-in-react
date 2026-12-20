@@ -3,7 +3,12 @@ import { CtrlPanelBody } from "../CtrlPanelBody/CtrlPanelBody";
 import { CtrlPanelFooter } from "../CtrlPanelFooter/CtrlPanelFooter";
 import "./CtrlPanel.css";
 
-export function CtrlPanel() {
+export function CtrlPanel({
+  currentCategory,
+  setCurrentCategory,
+  currentArtwork,
+  setCurrentArtwork,
+}) {
   const [isCollapsed, setIsCollapsed] = useState(false);
 
   function toggleCollapse() {
@@ -13,7 +18,14 @@ export function CtrlPanel() {
   }
   return (
     <div className={`control-panel ${isCollapsed ? "collapsed" : ""}`}>
-      {!isCollapsed && <CtrlPanelBody />}
+      {!isCollapsed && (
+        <CtrlPanelBody
+          currentCategory={currentCategory}
+          setCurrentCategory={setCurrentCategory}
+          currentArtwork={currentArtwork}
+          setCurrentArtwork={setCurrentArtwork}
+        />
+      )}
       <CtrlPanelFooter toggleCollapse={toggleCollapse} />
     </div>
   );
