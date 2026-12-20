@@ -1,9 +1,15 @@
 import { artData } from "../../../data/app-data";
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
+
+import type { CtrlDisplayProps } from "../../../types/types";
 import "./CtrlDisplay.css";
 
-export function CtrlDisplay({ category, currentArtwork, setCurrentArtwork }) {
-  const activeCategory = artData[category];
+export function CtrlDisplay({
+  categoryName,
+  currentArtwork,
+  setCurrentArtwork,
+}: CtrlDisplayProps) {
+  const activeCategory = artData[categoryName];
 
   const increment = () => {
     setCurrentArtwork((prev) => {
@@ -19,8 +25,8 @@ export function CtrlDisplay({ category, currentArtwork, setCurrentArtwork }) {
 
   return (
     <div className="control-display">
-      <h4>{category}</h4>
-      <h4>{activeCategory[currentArtwork].name}</h4>
+      <h4>{categoryName}</h4>
+      <h4>{activeCategory[currentArtwork]?.name}</h4>
 
       <div className="btn-wrapper">
         <button onClick={decrement} className="backward">

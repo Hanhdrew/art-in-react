@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { CtrlPanelBody } from "../CtrlPanelBody/CtrlPanelBody";
 import { CtrlPanelFooter } from "../CtrlPanelFooter/CtrlPanelFooter";
+
+import type { ArtworkProps } from "../../../types/types";
 import "./CtrlPanel.css";
 
 export function CtrlPanel({
@@ -8,13 +10,11 @@ export function CtrlPanel({
   setCurrentCategory,
   currentArtwork,
   setCurrentArtwork,
-}) {
-  const [isCollapsed, setIsCollapsed] = useState(false);
+}: ArtworkProps) {
+  const [isCollapsed, setIsCollapsed] = useState<boolean>(false);
 
   function toggleCollapse() {
-    setIsCollapsed((prev) => {
-      return !prev;
-    });
+    setIsCollapsed((prev) => !prev);
   }
   return (
     <div className={`control-panel ${isCollapsed ? "collapsed" : ""}`}>

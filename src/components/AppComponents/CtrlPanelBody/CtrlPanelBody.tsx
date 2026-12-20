@@ -1,5 +1,7 @@
 import { CtrlDisplay } from "../CtrlDisplay/CtrlDisplay";
 import { artData } from "../../../data/app-data";
+
+import type { ArtworkProps } from "../../../types/types";
 import "./CtrlPanelBody.css";
 
 export function CtrlPanelBody({
@@ -7,8 +9,8 @@ export function CtrlPanelBody({
   setCurrentCategory,
   currentArtwork,
   setCurrentArtwork,
-}) {
-  const categories = Object.keys(artData);
+}: ArtworkProps) {
+  const categories = Object.keys(artData) as (keyof typeof artData)[];
 
   function toggleDisplay(categoryName: string) {
     setCurrentCategory((prev) => (prev === categoryName ? null : categoryName));
@@ -16,21 +18,21 @@ export function CtrlPanelBody({
 
   return (
     <div className="control-panel-body">
-      {categories.map((category) => {
+      {categories.map((categoryName) => {
         return (
-          <div key={category} className="control-row-btn-wrapper">
+          <div key={categoryName} className="control-row-btn-wrapper">
             <button
-              key={category}
+              key={categoryName}
               className="control-row-button"
-              onClick={() => toggleDisplay(category)}>
-              {category}
+              onClick={() => toggleDisplay(categoryName)}>
+              {categoryName}
             </button>
 
-            {currentCategory === category && (
+            {currentCategory === categoryName && (
               <CtrlDisplay
                 currentArtwork={currentArtwork}
                 setCurrentArtwork={setCurrentArtwork}
-                category={category}
+                categoryName={categoryName}
               />
             )}
           </div>
