@@ -1,8 +1,8 @@
 import { Galaxy } from "../components/Categories/interactive/Galaxy";
 import { Doomfire } from "../components/Categories/animated/Doomfire";
 import { PixelArt } from "../components/Categories/static/PixelArt";
-import { createFireWork } from "../components/Categories/effects/fireworks";
-
+// import { createFireWork } from "../components/Categories/effects/fireworks";
+//work on compatibility with createfireworks
 export const linkData = [
   { title: "listOne", links: ["link", "link", "link", "link"] },
   { title: "listTwo", links: ["link", "link", "link", "link"] },
@@ -78,7 +78,7 @@ export const artData = {
       id: "fireworks",
       category: "effects",
       type: "effects",
-      component: createFireWork,
+      component: Galaxy,
       export: null,
     },
   ],

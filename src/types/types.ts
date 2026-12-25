@@ -7,8 +7,8 @@ export type FooterGroup = {
 };
 
 export type ArtworkProps = {
-  currentCategory: string | null;
-  setCurrentCategory: Dispatch<SetStateAction<string | null>>;
+  currentCategory: ArtCategory | null;
+  setCurrentCategory: Dispatch<SetStateAction<ArtCategory | null>>;
   currentArtwork: number;
   setCurrentArtwork: Dispatch<SetStateAction<number>>;
 };
@@ -23,3 +23,5 @@ export type CtrlDisplayProps = Pick<
 > & {
   categoryName: keyof typeof artData;
 };
+
+export type ArtCategory = keyof typeof artData;
