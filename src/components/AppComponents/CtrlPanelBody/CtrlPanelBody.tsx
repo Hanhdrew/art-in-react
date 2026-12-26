@@ -1,7 +1,7 @@
 import { CtrlDisplay } from "../CtrlDisplay/CtrlDisplay";
 import { artData } from "../../../data/app-data";
 
-import type { ArtworkProps } from "../../../types/types";
+import type { ArtworkProps, ArtCategory } from "../../../types/types";
 import "./CtrlPanelBody.css";
 
 export function CtrlPanelBody({
@@ -12,7 +12,7 @@ export function CtrlPanelBody({
 }: ArtworkProps) {
   const categories = Object.keys(artData) as (keyof typeof artData)[];
 
-  function toggleDisplay(categoryName: string) {
+  function toggleDisplay(categoryName: ArtCategory) {
     setCurrentCategory((prev) => (prev === categoryName ? null : categoryName));
   }
 
