@@ -1,14 +1,14 @@
-import { artData } from "../../../data/app-data";
+import { artData } from "../../../../data/app-data";
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
-import type { CtrlDisplayProps } from "../../../types/types";
-import "./CtrlDisplay.css";
+import type { ArtSelectorProps } from "../../../../types/types";
+import "./ArtSelector.css";
 
-export function CtrlDisplay({
+export function ArtSelector({
   categoryName,
   currentArtwork,
   setCurrentArtwork,
-}: CtrlDisplayProps) {
+}: ArtSelectorProps) {
   const activeCategory = artData[categoryName];
 
   const increment = () => {
@@ -25,7 +25,6 @@ export function CtrlDisplay({
 
   return (
     <div className="control-display">
-      <h4>{categoryName}</h4>
       <h4>{activeCategory[currentArtwork]?.name}</h4>
 
       <div className="btn-wrapper">

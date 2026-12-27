@@ -1,7 +1,7 @@
-import { CtrlDisplay } from "../CtrlDisplay/CtrlDisplay";
-import { artData } from "../../../data/app-data";
+import { ArtSelector } from "../ArtSelector/ArtSelector";
+import { artData } from "../../../../data/app-data";
 
-import type { ArtworkProps, ArtCategory } from "../../../types/types";
+import type { ArtworkProps, ArtCategory } from "../../../../types/types";
 import "./CtrlPanelBody.css";
 
 export function CtrlPanelBody({
@@ -29,7 +29,7 @@ export function CtrlPanelBody({
             </button>
 
             {currentCategory === categoryName && (
-              <CtrlDisplay
+              <ArtSelector
                 currentArtwork={currentArtwork}
                 setCurrentArtwork={setCurrentArtwork}
                 categoryName={categoryName}

@@ -1,4 +1,4 @@
-import type { CtrlPanelFooterProps } from "../../../types/types";
+import type { CtrlPanelFooterProps } from "../../../../types/types";
 import "./CtrlPanelFooter.css";
 
 export function CtrlPanelFooter({ toggleCollapse }: CtrlPanelFooterProps) {

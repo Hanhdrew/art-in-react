@@ -1,11 +1,10 @@
-import { Galaxy } from "../components/Categories/interactive/Galaxy";
-import { Doomfire } from "../components/Categories/animated/Doomfire";
-import { PixelArt } from "../components/Categories/static/PixelArt";
-// import { createFireWork } from "../components/Categories/effects/fireworks";
-//work on compatibility with createfireworks
+import { PixelArt } from "../components/ArtCategories/static/PixelArt";
+import { Doomfire } from "../components/ArtCategories/animated/Doomfire";
+import { Galaxy } from "../components/ArtCategories/interactive/Galaxy";
+
 export const linkData = [
-  { title: "listOne", links: ["link", "link", "link", "link"] },
-  { title: "listTwo", links: ["link", "link", "link", "link"] },
+  { title: "listOne", links: ["link1", "link2", "link3", "link4"] },
+  { title: "listTwo", links: ["link5", "link6", "link7", "link8"] },
 ];
 
 export const modalData = [
@@ -18,16 +17,24 @@ export const modalData = [
 export const artData = {
   static: [
     {
-      name: "cozy art 1",
-      id: "pixel-art",
+      name: "Sunset something",
+      id: "pixel-art-one",
       category: "cozy",
       type: "static",
       component: PixelArt,
       export: "image",
     },
     {
-      name: "cozy art 2",
-      id: "pixel-art",
+      name: "Beach something",
+      id: "pixel-art-two",
+      category: "cozy",
+      type: "static",
+      component: PixelArt,
+      export: "image",
+    },
+    {
+      name: "Snowfall",
+      id: "pixel-art-two",
       category: "cozy",
       type: "static",
       component: PixelArt,

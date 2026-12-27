@@ -17,7 +17,7 @@ export type CtrlPanelFooterProps = {
   toggleCollapse: () => void;
 };
 
-export type CtrlDisplayProps = Pick<
+export type ArtSelectorProps = Pick<
   ArtworkProps,
   "currentArtwork" | "setCurrentArtwork"
 > & {

@@ -10,3 +10,11 @@ body {
   justify-content: space-between;
   padding: 10px;
 }
+
+.display-area {
+  position: relative;
+  display: flex;
+  flex-grow: 1;
+  padding: 30px;
+  border: 2px solid black;
+}

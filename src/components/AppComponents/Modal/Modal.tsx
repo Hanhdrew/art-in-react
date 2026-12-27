@@ -17,3 +17,8 @@ export function Modal() {
     </div>
   );
 }
+
+//put modal logic in the footer
+//put modal state in either control panel main or footer
+//render it via the button in footer
+//optionally: consider multiple modals

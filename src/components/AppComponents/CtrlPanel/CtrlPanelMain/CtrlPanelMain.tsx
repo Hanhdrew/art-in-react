@@ -2,8 +2,8 @@ import { useState } from "react";
 import { CtrlPanelBody } from "../CtrlPanelBody/CtrlPanelBody";
 import { CtrlPanelFooter } from "../CtrlPanelFooter/CtrlPanelFooter";
 
-import type { ArtworkProps } from "../../../types/types";
-import "./CtrlPanel.css";
+import type { ArtworkProps } from "../../../../types/types";
+import "./CtrlPanelMain.css";
 
 export function CtrlPanel({
   currentCategory,

@@ -1,15 +1,15 @@
-import { DisplayArea } from "./components/AppComponents/DisplayArea/DisplayArea";
-import { Footer } from "./components/AppComponents/Footer/Footer";
-// import { Modal } from "./components/AppComponents/Modal/Modal";
+import { DisplayArea } from "./components/AppComponents/DisplayArea/CurrentDisplay";
+// import { Footer } from "./components/AppComponents/Footer/Footer";
 
 import "./App.css";
 
 export function App() {
   return (
     <>
-      <DisplayArea />
-      <Footer />
-      {/* <Modal /> */}
+      <main className="display-area">
+        <DisplayArea />
+      </main>
+      {/* <Footer /> */}
     </>
   );
 }
