@@ -4,9 +4,9 @@ import mary from "../assets/mary.jpg";
 import paladin from "../assets/paladin.png";
 import pistol from "../assets/pistol.jpg";
 
-import { Doomfire } from "../components/DisplayComponents/Doomfire";
-import { Galaxy } from "../components/DisplayComponents/Galaxy";
-import { createFireWork } from "../components/DisplayComponents/fireworks";
+import { Doomfire } from "../components/ArtComponents/Doomfire";
+import { Galaxy } from "../components/ArtComponents/Galaxy";
+import { createFireWork } from "../components/ArtComponents/fireworks";
 
 export const staticImages = {
   crow,

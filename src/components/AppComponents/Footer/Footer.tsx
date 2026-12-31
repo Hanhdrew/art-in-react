@@ -1,33 +1,31 @@
-// import { Links } from "../Links/Links";
-// import { linkData } from "../../../data/app-data";
-// import "./Footer.css";
+import { linkData } from "../../../data/app-data";
 
-// export function Footer() {
-//   return (
-//     <footer className="site-footer">
-//       <Links {...linkData[0]} />
+import type { FooterGroup } from "../../../types/types";
+import "./Footer.css";
 
-//       <img src="" alt="" />
+export function Footer() {
+  return (
+    <footer className="app-footer">
+      <Links {...linkData[0]} />
 
-//       <Links {...linkData[1]} />
-//     </footer>
-//   );
-// }
+      <img src="" alt="" />
 
-// import type { FooterGroup } from "../../../types/types";
-// import "./Links.css";
+      <Links {...linkData[1]} />
+    </footer>
+  );
+}
 
-// export function Links({ title, links }: FooterGroup) {
-//   return (
-//     <div className="links-container">
-//       <h3>{title}</h3>
-//       {links.map((link) => {
-//         return (
-//           <a key={link} href={link}>
-//             {link}
-//           </a>
-//         );
-//       })}
-//     </div>
-//   );
-// }
+export function Links({ title, links }: FooterGroup) {
+  return (
+    <div className="links-container">
+      <h3>{title}</h3>
+      {links.map((link) => {
+        return (
+          <a key={link} href={link}>
+            {link}
+          </a>
+        );
+      })}
+    </div>
+  );
+}

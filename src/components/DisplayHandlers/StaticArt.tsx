@@ -1,3 +1,3 @@
 export function StaticArt({ src }) {
-  return <img src={src.img} alt={src.alt} />;
+  return <img className="component-image" src={src.img} alt={src.alt} />;
 }

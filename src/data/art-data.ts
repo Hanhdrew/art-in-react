@@ -62,7 +62,7 @@ export const artData = {
   ],
   animated: [
     {
-      name: "Doomfire 1",
+      name: "Doomfire 1 faiegfaigfe",
       id: "doomfire",
       category: "retro",
       type: "animated",

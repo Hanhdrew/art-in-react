@@ -5,7 +5,7 @@ import { artData } from "../../../data/art-data";
 import type { ArtCategory } from "../../../types/types";
 import "./CurrentDisplay.css";
 
-export function DisplayArea() {
+export function CurrentDisplay() {
   const [currentCategory, setCurrentCategory] = useState<ArtCategory | null>(
     null,
   );
@@ -39,8 +39,10 @@ export function DisplayArea() {
 // - add functionality for the display handlers
 // - clean up components
 // - add static types to components and data
+// - wrapper for static images
 
 //future implementation:
 // - create layers for components
 // - create a state for layers
 // - dynamic states ?
+// - work on css for literally everything

@@ -1,5 +1,7 @@
-.control-display {
+.art-selector {
   position: absolute;
+  align-items: center;
+  width: max-content;
   left: 100%;
   top: 0;
   border: 2px solid green;
@@ -10,4 +12,5 @@
 .btn-wrapper {
   display: flex;
   gap: 5px;
+  background-color: blue;
 }

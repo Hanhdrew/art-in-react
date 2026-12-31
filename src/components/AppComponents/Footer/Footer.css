@@ -1,7 +1,7 @@
-.site-footer {
+.app-footer {
   display: flex;
   justify-content: space-between;
-  height: 100px;
+  width: 100%;
   border: 2px solid black;
 }
 

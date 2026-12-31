@@ -24,7 +24,7 @@ export function ArtSelector({
   };
 
   return (
-    <div className="control-display">
+    <div className="art-selector">
       <h4>{activeCategory[currentArtwork]?.name}</h4>
 
       <div className="btn-wrapper">
