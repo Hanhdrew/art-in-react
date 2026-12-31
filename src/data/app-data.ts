@@ -1,6 +1,39 @@
-import { PixelArt } from "../components/ArtCategories/static/PixelArt";
-import { Doomfire } from "../components/ArtCategories/animated/Doomfire";
-import { Galaxy } from "../components/ArtCategories/interactive/Galaxy";
+import crow from "../assets/crow.png";
+import logo from "../assets/logo.jpg";
+import mary from "../assets/mary.jpg";
+import paladin from "../assets/paladin.png";
+import pistol from "../assets/pistol.jpg";
+
+import { Doomfire } from "../components/DisplayComponents/Doomfire";
+import { Galaxy } from "../components/DisplayComponents/Galaxy";
+import { createFireWork } from "../components/DisplayComponents/fireworks";
+
+export const staticImages = {
+  crow,
+  logo,
+  mary,
+  paladin,
+  pistol,
+};
+
+export const animated = {
+  Doomfire,
+};
+
+export const background = {
+  blue: "blue",
+  red: "red",
+  purple: "purple",
+  green: "green",
+};
+
+export const interactive = {
+  Galaxy,
+};
+
+export const effects = {
+  createFireWork,
+};
 
 export const linkData = [
   { title: "listOne", links: ["link1", "link2", "link3", "link4"] },
@@ -13,80 +46,3 @@ export const modalData = [
   { type: "mp4", function: "save()" },
   { type: "interactive", function: "save()" },
 ];
-
-export const artData = {
-  static: [
-    {
-      name: "Sunset something",
-      id: "pixel-art-one",
-      category: "cozy",
-      type: "static",
-      component: PixelArt,
-      export: "image",
-    },
-    {
-      name: "Beach something",
-      id: "pixel-art-two",
-      category: "cozy",
-      type: "static",
-      component: PixelArt,
-      export: "image",
-    },
-    {
-      name: "Snowfall",
-      id: "pixel-art-two",
-      category: "cozy",
-      type: "static",
-      component: PixelArt,
-      export: "image",
-    },
-  ],
-  animated: [
-    {
-      name: "Doomfire 1",
-      id: "doomfire",
-      category: "retro",
-      type: "animated",
-      component: Doomfire,
-      export: "video",
-    },
-    {
-      name: "Doomfire 2",
-      id: "doomfire",
-      category: "retro",
-      type: "animated",
-      component: Doomfire,
-      export: "video",
-    },
-  ],
-  background: [
-    {
-      name: "Galaxy 1",
-      id: "galaxy",
-      category: "space",
-      type: "interactive",
-      component: Galaxy,
-      export: "interactive",
-    },
-  ],
-  interactive: [
-    {
-      name: "Galaxy 2",
-      id: "galaxy",
-      category: "space",
-      type: "interactive",
-      component: Galaxy,
-      export: "interactive",
-    },
-  ],
-  effects: [
-    {
-      name: "Fireworks 1",
-      id: "fireworks",
-      category: "effects",
-      type: "effects",
-      component: Galaxy,
-      export: null,
-    },
-  ],
-};

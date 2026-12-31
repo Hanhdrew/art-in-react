@@ -1,4 +1,4 @@
-import { modalData } from "../../../data/app-data";
+import { modalData } from "../../../data/art-data";
 
 import "./Modal.css";
 

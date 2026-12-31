@@ -1,4 +1,4 @@
-import { artData } from "../../../../data/app-data";
+import { artData } from "../../../../data/art-data";
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
 import type { ArtSelectorProps } from "../../../../types/types";

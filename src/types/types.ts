@@ -1,4 +1,4 @@
-import { artData } from "../data/app-data";
+import { artData } from "../data/art-data";
 import type { Dispatch, SetStateAction } from "react";
 
 export type FooterGroup = {

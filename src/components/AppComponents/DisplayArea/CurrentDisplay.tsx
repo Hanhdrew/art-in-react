@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { CtrlPanel } from "../CtrlPanel/CtrlPanelMain/CtrlPanelMain";
-import { artData } from "../../../data/app-data";
+import { artData } from "../../../data/art-data";
 
 import type { ArtCategory } from "../../../types/types";
 import "./CurrentDisplay.css";
@@ -17,12 +17,13 @@ export function DisplayArea() {
       ? artData[currentCategory]?.[currentArtwork]
       : null;
 
-  const ArtworkComponent = selectedArtwork?.component;
+  const ArtworkComponent = selectedArtwork?.handler;
+  const src = selectedArtwork?.src;
 
   return (
     <>
       <div className="current-display">
-        {ArtworkComponent && <ArtworkComponent />}
+        {ArtworkComponent && <ArtworkComponent src={src} />}
       </div>
       <CtrlPanel
         currentArtwork={currentArtwork}
@@ -33,3 +34,13 @@ export function DisplayArea() {
     </>
   );
 }
+
+//todo:
+// - add functionality for the display handlers
+// - clean up components
+// - add static types to components and data
+
+//future implementation:
+// - create layers for components
+// - create a state for layers
+// - dynamic states ?

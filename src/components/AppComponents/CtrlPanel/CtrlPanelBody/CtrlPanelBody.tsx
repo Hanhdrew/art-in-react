@@ -1,5 +1,5 @@
 import { ArtSelector } from "../ArtSelector/ArtSelector";
-import { artData } from "../../../../data/app-data";
+import { artData } from "../../../../data/art-data";
 
 import type { ArtworkProps, ArtCategory } from "../../../../types/types";
 import "./CtrlPanelBody.css";
