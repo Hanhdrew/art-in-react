@@ -1,3 +1,14 @@
+:root {
+  --shadow-main: 0 5px 10px rgba(0, 0, 0, 0.8);
+  --shadow-inset: inset 0 2.5px 0 rgb(255, 255, 255, 0.5);
+  --color1: #0d0b14;
+  --color2: #1e1829;
+  --color3: #352e46;
+  --color4: #6b5f84;
+  --color5: #b8afcc;
+  --color6: #f4f2fa;
+}
+
 *,
 *::before,
 *::after {

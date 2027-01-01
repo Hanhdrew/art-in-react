@@ -39,7 +39,8 @@ export function CurrentDisplay() {
 // - add functionality for the display handlers
 // - clean up components
 // - add static types to components and data
-// - wrapper for static images
+// - fix galaxy
+// - give ts particles 100% x 100% dimensions
 
 //future implementation:
 // - create layers for components

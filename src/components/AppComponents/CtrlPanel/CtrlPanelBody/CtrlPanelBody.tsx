@@ -14,6 +14,7 @@ export function CtrlPanelBody({
 
   function toggleDisplay(categoryName: ArtCategory) {
     setCurrentCategory((prev) => (prev === categoryName ? null : categoryName));
+    setCurrentArtwork(0);
   }
 
   return (
