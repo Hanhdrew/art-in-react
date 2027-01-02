@@ -62,13 +62,22 @@ export const artData = {
   ],
   animated: [
     {
-      name: "Doomfire 1 faiegfaigfe",
-      id: "doomfire",
+      name: "Doom Fire",
+      id: "DoomFire",
       category: "retro",
       type: "animated",
       handler: AnimatedArt,
       export: "video",
-      src: { component: animated.Doomfire, alt: "Doomfire" },
+      src: { component: animated.DoomFire, alt: "DoomFire" },
+    },
+    {
+      name: "spirit Fire",
+      id: "spiritFire",
+      category: "retro",
+      type: "animated",
+      handler: AnimatedArt,
+      export: "video",
+      src: { component: animated.SpiritFire, alt: "DoomFire" },
     },
   ],
   background: [

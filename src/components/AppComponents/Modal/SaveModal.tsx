@@ -1,12 +1,17 @@
-import { modalData } from "../../../data/art-data";
-
+import { modalData } from "../../../data/app-data";
 import "./Modal.css";
 
-export function Modal() {
+interface SaveModalProps {
+  setIsVisible: React.Dispatch<React.SetStateAction<boolean>>;
+}
+
+export function SaveModal({ setIsVisible }: SaveModalProps) {
   return (
     <div className="modal-overlay">
       <div className="modal">
-        <button className="exit-btn">Exit</button>
+        <button onClick={() => setIsVisible(false)} className="exit-btn">
+          Exit
+        </button>
         <div className="modal-header">
           <h4>Save as</h4>
           {modalData.map((item) => {
@@ -17,8 +22,3 @@ export function Modal() {
     </div>
   );
 }
-
-//put modal logic in the footer
-//put modal state in either control panel main or footer
-//render it via the button in footer
-//optionally: consider multiple modals

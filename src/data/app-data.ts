@@ -4,7 +4,8 @@ import mary from "../assets/mary.jpg";
 import paladin from "../assets/paladin.png";
 import pistol from "../assets/pistol.jpg";
 
-import { Doomfire } from "../components/ArtComponents/Doomfire";
+import { SpiritFire } from "../components/ArtComponents/SpiritFire";
+import { DoomFire } from "../components/ArtComponents/Doomfire";
 import { Galaxy } from "../components/ArtComponents/Galaxy";
 import { createFireWork } from "../components/ArtComponents/fireworks";
 
@@ -17,7 +18,8 @@ export const staticImages = {
 };
 
 export const animated = {
-  Doomfire,
+  DoomFire,
+  SpiritFire,
 };
 
 export const background = {
