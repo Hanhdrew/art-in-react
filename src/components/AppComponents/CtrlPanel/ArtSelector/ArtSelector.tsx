@@ -25,6 +25,7 @@ export function ArtSelector({
 
   return (
     <div className="art-selector">
+      <h4>{activeCategory[currentArtwork]?.name}</h4>
       <div className="btn-wrapper">
         <button onClick={decrement} className="backward">
           <LuChevronLeft />
@@ -34,7 +35,6 @@ export function ArtSelector({
           <LuChevronRight />
         </button>
       </div>
-      <h4>{activeCategory[currentArtwork]?.name}</h4>
     </div>
   );
 }

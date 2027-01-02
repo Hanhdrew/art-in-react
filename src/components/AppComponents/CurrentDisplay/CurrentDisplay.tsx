@@ -38,12 +38,11 @@ export function CurrentDisplay() {
 //todo:
 // - add functionality for the display handlers
 // - clean up components
-// - add static types to components and data
-// - fix galaxy
-// - give ts particles 100% x 100% dimensions
 
 //future implementation:
 // - create layers for components
 // - create a state for layers
 // - dynamic states ?
 // - work on css for literally everything
+// - button selector components
+// - color picker

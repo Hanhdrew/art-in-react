@@ -2,7 +2,8 @@
 
 body {
   font-family: "Montserrat", sans-serif;
-  background-color: gray;
+  background-color: var(--clr-bk-secondary);
+  color: var(--clr-txt-primary);
   padding: 10px;
   font-size: 1rem;
 }
@@ -11,17 +12,30 @@ body {
   position: relative;
   display: flex;
   flex-grow: 1;
+  /* align-items: flex-end; */
   width: 100%;
   padding: 15px;
-  border: 2px solid orange;
+  border: 1px solid var(--clr-bk-accent);
   max-width: 1200px;
   border-radius: 10px;
   box-shadow: var(--shadow-main);
-  box-shadow: var(--shadow-inset);
 }
 
 button {
+  color: inherit;
   font-family: inherit;
   font-size: inherit;
-  padding: 2px 4px;
+
+  border: 1px solid var(--clr-txt-primary);
+  background-color: var(--clr-bk-primary);
+  border-radius: 5px;
+  padding: 0.2em;
+  width: 100%;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--clr-txt-primary);
+  color: var(--clr-bk-primary);
+  border-color: var(--clr-bk-primary);
 }

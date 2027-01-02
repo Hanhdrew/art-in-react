@@ -1,12 +1,12 @@
 :root {
-  --shadow-main: 0 5px 10px rgba(0, 0, 0, 0.8);
-  --shadow-inset: inset 0 2.5px 0 rgb(255, 255, 255, 0.5);
-  --color1: #0d0b14;
-  --color2: #1e1829;
-  --color3: #352e46;
-  --color4: #6b5f84;
-  --color5: #b8afcc;
-  --color6: #f4f2fa;
+  --shadow-main: 0 3px 5px rgba(0, 0, 0, 0.8);
+  --shadow-inset: inset 1px 1px 3px rgb(255, 255, 255, 0.3);
+  --clr-bk-accent: #0d0b14;
+  --clr-bk-secondary: #1e1829;
+  --clr-bk-primary: #352e46;
+  --clr-txt-accent: #6b5f84;
+  --clr-txt-secondary: #b8afcc;
+  --clr-txt-primary: #f4f2fa;
 }
 
 *,

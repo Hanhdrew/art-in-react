@@ -4,14 +4,17 @@
   justify-content: space-between;
   gap: 30px;
   width: 300px;
-  border: 1px solid blue;
   padding: 10px;
   z-index: 1;
-  background-color: rgba(128, 0, 128, 0.5);
+  border-radius: 10px;
+  box-shadow: var(--shadow-inset);
+  box-shadow: var(--shadow-main);
+  background-color: rgba(13, 11, 20, 0.4);
 }
 
 .control-panel.collapsed {
-  width: fit-content;
-  height: fit-content;
-  margin-top: auto;
+  /* background-color: blue; */
+  /* position: absolute;
+  bottom: 30px; */
+  align-self: flex-end;
 }

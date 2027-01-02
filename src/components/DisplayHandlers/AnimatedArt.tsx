@@ -1,3 +1,4 @@
-export function AnimatedArt() {
-  return <div></div>;
+export function AnimatedArt({ src }) {
+  const Component = src.component;
+  return <Component />;
 }
